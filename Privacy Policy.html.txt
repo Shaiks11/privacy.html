@@ -1,0 +1,48 @@
+Privacy Policy – Pi Network AI Video Generator
+
+
+This Privacy Policy explains how the Pi Network AI Video Generator (“we”, “our”, “the App”) collects, uses, and protects information when you use our application on the Pi Network Developer Platform.
+
+1. Information We Collect
+
+Authentication Data: We use Pi Network authentication to verify your account.
+
+Usage Data: We may collect anonymous information about app usage (e.g., number of videos generated).
+
+Generated Content: AI-generated videos may be stored temporarily to provide services but are not shared with third parties.
+
+2. How We Use Information
+
+To provide AI video generation functionality.
+
+To improve the performance and quality of the service.
+
+To ensure compliance with Pi Network and legal requirements.
+
+3. Data Sharing
+
+We do not sell, rent, or trade your personal data.
+
+Limited data may be shared with Pi Network (for authentication and compliance).
+
+4. Data Retention
+
+Generated videos and related data may be stored temporarily.
+
+Users may request deletion of their generated content.
+
+5. Security
+
+We use reasonable security measures to protect your information. However, no method of transmission or storage is 100% secure.
+
+6. Your Rights
+
+You can request access or deletion of your data.
+
+You may stop using the app at any time, which will stop further data collection.
+
+7. Changes
+
+We may update this Privacy Policy from time to time. Changes will be effective upon posting.
+
+Contact: If you have questions, contact us at [alifeenterprisses786@gmail.com].
